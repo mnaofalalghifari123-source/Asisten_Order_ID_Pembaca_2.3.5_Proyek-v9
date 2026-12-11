@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="GlowButton">
+        <attr name="glowVariant" format="enum">
+            <enum name="orange" value="0" />
+            <enum name="cyan" value="1" />
+        </attr>
+    </declare-styleable>
+</resources>

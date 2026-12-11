@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Dark Mode Premium v2.3.4 (revisi v6) -->
+    <color name="bg_app">#0B0F19</color>
+    <color name="bg_card">#131A2A</color>
+    <color name="bg_card_top">#172036</color>
+    <color name="bg_input">#0F1524</color>
+    <color name="card_stroke">#26324D</color>
+    <color name="divider">#1E293B</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_tertiary">#94A3B8</color>
+
+    <color name="brand_orange">#F97316</color>
+    <color name="brand_orange_dark">#EA580C</color>
+    <color name="brand_orange_deep">#C2410C</color>
+    <color name="brand_orange_soft">#FDBA74</color>
+    <color name="accent_cyan">#00E5FF</color>
+    <color name="accent_cyan_dark">#00B8D4</color>
+    <color name="accent_cyan_stroke">#9900E5FF</color>
+    <color name="accent_cyan_tint">#1400E5FF</color>
+    <color name="brand_teal">#2DD4BF</color>
+
+    <color name="status_active">#22C55E</color>
+    <color name="status_active_deep">#15803D</color>
+    <color name="status_warn">#F59E0B</color>
+    <color name="status_error">#F87171</color>
+    <color name="status_idle">#64748B</color>
+
+    <color name="overlay_bg">#F2131A2A</color>
+    <color name="ripple_light">#33FFFFFF</color>
+    <color name="ripple_cyan">#3300E5FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

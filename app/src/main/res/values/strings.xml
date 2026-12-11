@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asisten Order ID 2.3.5</string>
+    <string name="header_title">Asisten Order ID</string>
+    <string name="header_subtitle">Pembaca Lalamove Driver Indonesia • v2.3.5 • Android 15</string>
+    <string name="accessibility_service_label">Asisten Order ID Pembaca 2.3.5</string>
+    <string name="accessibility_service_description">Membaca daftar order Lalamove Driver Indonesia (aksesibilitas, dengan cadangan OCR layar lewat Shizuku) dan membantu mengambil order sesuai kriteria filter (termasuk filter Orderan Searah).</string>
+</resources>
